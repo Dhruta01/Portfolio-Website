@@ -1,0 +1,952 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+  <!-- ============================================================
+       META & SEO
+       ============================================================ -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+  <!-- Primary SEO -->
+  <title>Dhruta Nalawade | Full Stack Developer & Cloud Enthusiast</title>
+  <meta name="description"
+    content="Professional portfolio of Dhruta Santosh Nalawade — Full Stack Developer & Cloud/DevOps Enthusiast. Explore academic projects, serverless architectures, and technical skillsets." />
+  <meta name="keywords"
+    content="Dhruta Nalawade, Full Stack Developer, React, Next.js, Cloud Computing, DevOps, AWS EC2, Serverless contact form, Navi Mumbai, Portfolio" />
+  <meta name="author" content="Dhruta Santosh Nalawade" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type"        content="website" />
+  <meta property="og:url"         content="https://github.com/Dhruta01" />
+  <meta property="og:title"       content="Dhruta Nalawade | Full Stack Developer & Cloud Enthusiast" />
+  <meta property="og:description" content="Explore Dhruta's web applications, serverless designs, certifications, and academic background." />
+  <meta property="og:image"       content="https://dhruta-nalawade.vercel.app/assets/og-preview.png" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card"        content="summary_large_image" />
+  <meta name="twitter:title"       content="Dhruta Nalawade | Full Stack Developer" />
+  <meta name="twitter:description" content="Personal portfolio website of Dhruta Santosh Nalawade." />
+
+  <!-- Canonical Link -->
+  <link rel="canonical" href="https://github.com/Dhruta01" />
+
+  <!-- Favicon (modern SVG emoji) -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚀</text></svg>" />
+
+  <!-- Google Fonts Preconnect -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Fira+Code:wght@400;500&display=swap"
+    rel="stylesheet" />
+
+  <!-- Main CSS Sheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ============================================================
+       SCROLL PROGRESS BAR
+       ============================================================ -->
+  <div id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- ============================================================
+       BACKGROUND GRADIENT ORBS
+       ============================================================ -->
+  <div class="bg-orbs" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+    <div class="orb orb-4"></div>
+  </div>
+
+  <!-- ============================================================
+       PAGE LOADER
+       ============================================================ -->
+  <div id="page-loader" role="status" aria-label="Loading portfolio">
+    <div class="loader-logo">DN.</div>
+    <div class="loader-bar">
+      <div class="loader-bar-fill"></div>
+    </div>
+    <div class="loader-text">Loading premium experience…</div>
+  </div>
+
+  <!-- ============================================================
+       NAVBAR
+       ============================================================ -->
+  <nav id="navbar" role="navigation" aria-label="Main Navigation">
+    <div class="nav-container">
+
+      <!-- Logo -->
+      <a href="#hero" class="nav-logo" aria-label="Dhruta Nalawade Logo">DN.</a>
+
+      <!-- Desktop Links -->
+      <div class="nav-links" role="list">
+        <a href="#about"          role="listitem">About</a>
+        <a href="#skills"         role="listitem">Skills</a>
+        <a href="#projects"       role="listitem">Projects</a>
+        <a href="#education"      role="listitem">Education</a>
+        <a href="#certifications" role="listitem">Certificates</a>
+        <a href="#contact"        role="listitem">Contact</a>
+      </div>
+
+      <!-- Theme & Hamburger Actions -->
+      <div class="nav-actions">
+        <button id="theme-toggle" aria-label="Toggle light/dark theme" title="Toggle theme">🌙</button>
+        <button
+          id="hamburger"
+          class="hamburger"
+          aria-label="Toggle mobile menu"
+          aria-expanded="false"
+          aria-controls="mobile-nav">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+
+    </div>
+  </nav>
+
+  <!-- Mobile Overlay Navigation -->
+  <div id="mobile-nav" class="mobile-nav" aria-label="Mobile navigation menu" role="dialog">
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#education">Education</a>
+    <a href="#certifications">Certificates</a>
+    <a href="#contact">Contact</a>
+  </div>
+
+  <!-- ============================================================
+       MAIN SECTIONS
+       ============================================================ -->
+  <main id="main-content">
+
+    <!-- ══════════════════════════════════════════════════════
+         HERO SECTION
+         ══════════════════════════════════════════════════════ -->
+    <section id="hero" class="section" aria-labelledby="hero-heading">
+
+      <!-- Canvas Star-field Background -->
+      <canvas id="hero-canvas" aria-hidden="true"></canvas>
+
+      <div class="container" style="position:relative;z-index:1;">
+        <div class="hero-grid">
+
+          <!-- Left content -->
+          <div class="hero-content">
+
+            <div class="hero-badge">Open for Internships & Opportunities</div>
+
+            <p class="hero-greeting">Hi, I'm Dhruta Nalawade</p>
+
+            <h1 id="hero-heading" class="hero-name">
+              Full Stack<br />
+              <span class="grad-text">Developer</span>
+            </h1>
+
+            <div class="hero-title-wrap">
+              <span class="hero-title-prefix">I am a </span>
+              <span id="typing-text" aria-live="polite">Full Stack Developer</span>
+              <span class="cursor" aria-hidden="true"></span>
+            </div>
+
+            <p class="hero-description">
+              A motivated Computer Science graduate specializing in modern frontend and backend development. 
+              Equipped with a solid foundation in building web applications and hosting cloud environments. 
+              Actively mastering DevOps pipelines, bash scripting, and AWS infrastructures.
+            </p>
+
+            <!-- Buttons -->
+            <div class="hero-actions">
+              <a href="#projects" class="btn btn-primary" id="hero-view-projects">
+                🚀 View Projects
+              </a>
+              <a href="assets/resume.pdf" class="btn btn-outline" id="hero-download-resume" download aria-label="Download PDF Resume">
+                📄 Download Resume
+              </a>
+              <a href="#contact" class="btn btn-outline" id="hero-contact-me">
+                💬 Contact Me
+              </a>
+            </div>
+
+            <!-- Animated Counters -->
+            <div class="hero-stats">
+              <div class="hero-stat">
+                <div class="hero-stat-value">
+                  <span data-count="7" data-suffix="+">7+</span>
+                </div>
+                <div class="hero-stat-label">Projects Built</div>
+              </div>
+              <div class="hero-stat">
+                <div class="hero-stat-value">
+                  <span data-count="3" data-suffix="">3</span>
+                </div>
+                <div class="hero-stat-label">Certifications</div>
+              </div>
+              <div class="hero-stat">
+                <div class="hero-stat-value">
+                  <span data-count="9.0" data-suffix="" data-float="true">9.0</span>
+                </div>
+                <div class="hero-stat-label">B.Sc. CGPA</div>
+              </div>
+            </div>
+
+          </div><!-- /hero-content -->
+
+          <!-- Right content — Premium SVG Workspace Graphics (Recruiter Friendly photo placeholder) -->
+          <div class="hero-avatar-wrap" aria-label="Developer avatar graphics placeholder">
+            <div class="avatar-orbit" aria-hidden="true"></div>
+            <div class="avatar-orbit-2" aria-hidden="true"></div>
+            <div class="avatar-container">
+              <div class="avatar-graphic">
+                <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                  <!-- Abstract developer representation -->
+                  <defs>
+                    <linearGradient id="avatar-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                      <stop offset="0%" stop-color="#8b5cf6" />
+                      <stop offset="100%" stop-color="#06b6d4" />
+                    </linearGradient>
+                  </defs>
+                  <!-- Head -->
+                  <circle cx="50" cy="35" r="18" fill="url(#avatar-grad)" opacity="0.85" />
+                  <!-- Shoulders/Torso -->
+                  <path d="M20 78 C20 58, 80 58, 80 78 Z" fill="url(#avatar-grad)" opacity="0.7" />
+                  <!-- Coding lines -->
+                  <rect x="35" y="80" width="30" height="2" rx="1" fill="#8b5cf6" opacity="0.6" />
+                  <rect x="42" y="86" width="16" height="2" rx="1" fill="#06b6d4" opacity="0.5" />
+                </svg>
+              </div>
+            </div>
+          </div>
+
+        </div><!-- /hero-grid -->
+      </div><!-- /container -->
+
+      <!-- Scroll Mouse Symbol -->
+      <div class="scroll-indicator" aria-hidden="true">
+        <div class="scroll-mouse">
+          <div class="scroll-wheel"></div>
+        </div>
+        <span>Scroll Down</span>
+      </div>
+
+    </section><!-- /hero -->
+
+    <!-- ══════════════════════════════════════════════════════
+         ABOUT ME SECTION
+         ══════════════════════════════════════════════════════ -->
+    <section id="about" class="section" aria-labelledby="about-heading">
+      <div class="container">
+
+        <div class="section-header reveal">
+          <span class="section-tag">// bios.json</span>
+          <h2 id="about-heading" class="section-title">About Me</h2>
+          <p class="section-subtitle">A brief overview of my technical profile and roadmap.</p>
+        </div>
+
+        <div class="about-grid">
+
+          <!-- Left side — Dynamic Code card -->
+          <div class="about-visual reveal-left">
+            <div class="about-code-block glass-card">
+              <code>
+                <span class="code-line"><span class="code-keyword">const</span> <span class="code-fn">developer</span> = {</span>
+                <span class="code-line">  <span class="code-prop">name</span>: <span class="code-string">"Dhruta Nalawade"</span>,</span>
+                <span class="code-line">  <span class="code-prop">focus</span>: <span class="code-string">"Web App & DevOps Pipeline"</span>,</span>
+                <span class="code-line">  <span class="code-prop">stack</span>: [<span class="code-string">"React"</span>, <span class="code-string">"Next.js"</span>, <span class="code-string">"AWS"</span>, <span class="code-string">"Linux"</span>],</span>
+                <span class="code-line">  <span class="code-prop">motto</span>: <span class="code-string">"Automate and Scale"</span>,</span>
+                <span class="code-line">  <span class="code-prop">hobbies</span>: [<span class="code-string">"Problem Solving"</span>, <span class="code-string">"Tech Blogging"</span>]</span>
+                <span class="code-line">};</span>
+              </code>
+            </div>
+
+            <!-- Skills chips -->
+            <div class="about-tag-cloud">
+              <span class="about-tag">React</span>
+              <span class="about-tag">Next.js</span>
+              <span class="about-tag">AWS</span>
+              <span class="about-tag">Ubuntu Linux</span>
+              <span class="about-tag">Bash Scripts</span>
+              <span class="about-tag">Firebase</span>
+              <span class="about-tag">Git/GitHub</span>
+              <span class="about-tag">Python</span>
+              <span class="about-tag">JavaScript</span>
+            </div>
+          </div>
+
+          <!-- Right side — Bio content -->
+          <div class="about-text reveal-right">
+            <h3>Bridging the gap between code and infrastructure ⚙️</h3>
+            
+            <p>
+              I have a solid foundation in web development with working knowledge of <strong>JavaScript</strong>, 
+              <strong>Python</strong>, <strong>React</strong>, and <strong>Next.js</strong>. I am experienced in 
+              building functional web applications and understanding core development concepts.
+            </p>
+
+            <p>
+              Currently, I am enhancing my skills through a <strong>DevOps-focused learning path</strong>, 
+              gaining hands-on experience with <strong>Bash scripting</strong>, <strong>Linux environments</strong>, 
+              <strong>AWS Cloud resources</strong>, and virtual machine management.
+            </p>
+
+            <p>
+              I also have a basic understanding of cloud computing concepts and deployment practices. 
+              I constantly look for opportunities to improve my skills by building real-world projects and 
+              integrating automated setups.
+            </p>
+
+            <!-- Info Matrix -->
+            <div class="about-info-grid">
+              <div class="about-info-item">
+                <span class="about-info-icon" aria-hidden="true">📍</span>
+                <div>
+                  <span class="about-info-label">Address</span>
+                  <span class="about-info-value">Ghansoli, Navi Mumbai</span>
+                </div>
+              </div>
+              <div class="about-info-item">
+                <span class="about-info-icon" aria-hidden="true">📧</span>
+                <div>
+                  <span class="about-info-label">Email</span>
+                  <span class="about-info-value">dhruta597@gmail.com</span>
+                </div>
+              </div>
+              <div class="about-info-item">
+                <span class="about-info-icon" aria-hidden="true">📱</span>
+                <div>
+                  <span class="about-info-label">Phone</span>
+                  <span class="about-info-value">9579000867</span>
+                </div>
+              </div>
+              <div class="about-info-item">
+                <span class="about-info-icon" aria-hidden="true">💼</span>
+                <div>
+                  <span class="about-info-label">Target Role</span>
+                  <span class="about-info-value">Associate Developer / DevOps Intern</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Resume Download Action in Bio -->
+            <div style="margin-top: 1.8rem;">
+              <a href="assets/resume.pdf" class="btn btn-primary" download aria-label="Download PDF Resume from Bio">
+                📄 Download Resume
+              </a>
+            </div>
+
+          </div>
+
+        </div><!-- /about-grid -->
+      </div><!-- /container -->
+    </section><!-- /about -->
+
+    <!-- ══════════════════════════════════════════════════════
+         TECHNICAL SKILLS SECTION
+         ══════════════════════════════════════════════════════ -->
+    <section id="skills" class="section" aria-labelledby="skills-heading">
+      <div class="container">
+
+        <div class="section-header reveal">
+          <span class="section-tag">// skills.config</span>
+          <h2 id="skills-heading" class="section-title">Technical Skills</h2>
+          <p class="section-subtitle">Proficiencies categorized by development and infrastructure domains.</p>
+        </div>
+
+        <div class="skills-categories">
+
+          <!-- Languages -->
+          <div class="reveal">
+            <h3 class="skills-category-title">💻 Programming Languages</h3>
+            <div class="skills-grid">
+              <div class="skill-card glass-card reveal-scale delay-1">
+                <span class="skill-icon" aria-hidden="true">🟡</span>
+                <span class="skill-name">JavaScript</span>
+                <div class="skill-level">
+                  <div class="skill-level-fill" data-width="85%"></div>
+                </div>
+              </div>
+              <div class="skill-card glass-card reveal-scale delay-2">
+                <span class="skill-icon" aria-hidden="true">🐍</span>
+                <span class="skill-name">Python</span>
+                <div class="skill-level">
+                  <div class="skill-level-fill" data-width="72%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Frontend -->
+          <div class="reveal">
+            <h3 class="skills-category-title">🎨 Frontend Technologies</h3>
+            <div class="skills-grid">
+              <div class="skill-card glass-card reveal-scale delay-1">
+                <span class="skill-icon" aria-hidden="true">🧡</span>
+                <span class="skill-name">HTML5</span>
+                <div class="skill-level">
+                  <div class="skill-level-fill" data-width="90%"></div>
+                </div>
+              </div>
+              <div class="skill-card glass-card reveal-scale delay-2">
+                <span class="skill-icon" aria-hidden="true">🔵</span>
+                <span class="skill-name">CSS3</span>
+                <div class="skill-level">
+                  <div class="skill-level-fill" data-width="85%"></div>
+                </div>
+              </div>
+              <div class="skill-card glass-card reveal-scale delay-3">
+                <span class="skill-icon" aria-hidden="true">⚛️</span>
+                <span class="skill-name">React</span>
+                <div class="skill-level">
+                  <div class="skill-level-fill" data-width="80%"></div>
+                </div>
+              </div>
+              <div class="skill-card glass-card reveal-scale delay-4">
+                <span class="skill-icon" aria-hidden="true">▲</span>
+                <span class="skill-name">Next.js</span>
+                <div class="skill-level">
+                  <div class="skill-level-fill" data-width="75%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Cloud -->
+          <div class="reveal">
+            <h3 class="skills-category-title">☁️ Cloud Platforms</h3>
+            <div class="skills-grid">
+              <div class="skill-card glass-card reveal-scale delay-1">
+                <span class="skill-icon" aria-hidden="true">🟠</span>
+                <span class="skill-name">AWS</span>
+                <div class="skill-level">
+                  <div class="skill-level-fill" data-width="62%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- DevOps -->
+          <div class="reveal">
+            <h3 class="skills-category-title">⚙️ Infrastructure & DevOps</h3>
+            <div class="skills-grid">
+              <div class="skill-card glass-card reveal-scale delay-1">
+                <span class="skill-icon" aria-hidden="true">🐧</span>
+                <span class="skill-name">Linux</span>
+                <div class="skill-level">
+                  <div class="skill-level-fill" data-width="68%"></div>
+                </div>
+              </div>
+              <div class="skill-card glass-card reveal-scale delay-2">
+                <span class="skill-icon" aria-hidden="true">📜</span>
+                <span class="skill-name">Bash Scripting</span>
+                <div class="skill-level">
+                  <div class="skill-level-fill" data-width="60%"></div>
+                </div>
+              </div>
+              <div class="skill-card glass-card reveal-scale delay-3">
+                <span class="skill-icon" aria-hidden="true">🔄</span>
+                <span class="skill-name">DevOps Concepts</span>
+                <div class="skill-level">
+                  <div class="skill-level-fill" data-width="55%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tools -->
+          <div class="reveal">
+            <h3 class="skills-category-title">🔧 Developer Tools</h3>
+            <div class="skills-grid">
+              <div class="skill-card glass-card reveal-scale delay-1">
+                <span class="skill-icon" aria-hidden="true">🐙</span>
+                <span class="skill-name">Git</span>
+                <div class="skill-level">
+                  <div class="skill-level-fill" data-width="82%"></div>
+                </div>
+              </div>
+              <div class="skill-card glass-card reveal-scale delay-2">
+                <span class="skill-icon" aria-hidden="true">🐱</span>
+                <span class="skill-name">GitHub</span>
+                <div class="skill-level">
+                  <div class="skill-level-fill" data-width="80%"></div>
+                </div>
+              </div>
+              <div class="skill-card glass-card reveal-scale delay-3">
+                <span class="skill-icon" aria-hidden="true">🖥️</span>
+                <span class="skill-name">VS Code</span>
+                <div class="skill-level">
+                  <div class="skill-level-fill" data-width="90%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div><!-- /skills-categories -->
+      </div><!-- /container -->
+    </section><!-- /skills -->
+
+    <!-- ══════════════════════════════════════════════════════
+         PROJECTS SECTION
+         ══════════════════════════════════════════════════════ -->
+    <section id="projects" class="section" aria-labelledby="projects-heading">
+      <div class="container">
+
+        <div class="section-header reveal">
+          <span class="section-tag">// projects.log</span>
+          <h2 id="projects-heading" class="section-title">Featured Projects</h2>
+          <p class="section-subtitle">A collection of cloud architectures, frontend web apps, and scripts.</p>
+        </div>
+
+        <div class="projects-grid">
+
+          <!-- Project 1 — AI Mock Interview -->
+          <article class="project-card glass-card reveal delay-1">
+            <div class="project-header">
+              <span class="project-number">01</span>
+              <span class="project-status">Academic Project</span>
+            </div>
+            <h3 class="project-title">AI Mock Interview Platform</h3>
+            <p class="project-desc">
+              Developed an AI-powered mock interview platform with secure user authentication, question generation, and analytics.
+            </p>
+            <div class="project-badges">
+              <span class="project-badge">React</span>
+              <span class="project-badge">Next.js</span>
+              <span class="project-badge">Firebase</span>
+            </div>
+            <div class="project-request-badge">
+              🔒 Source code available on request
+            </div>
+            <div class="project-links">
+              <button class="btn btn-primary btn-sm btn-details" data-project-id="1">
+                🔍 Details
+              </button>
+            </div>
+          </article>
+
+          <!-- Project 2 — Ads Generator -->
+          <article class="project-card glass-card reveal delay-2">
+            <div class="project-header">
+              <span class="project-number">02</span>
+              <span class="project-status">Academic Project</span>
+            </div>
+            <h3 class="project-title">Ads Generator</h3>
+            <p class="project-desc">
+              Developed a web-based advertisement generator for creating images and video ads with auth and dynamic tools.
+            </p>
+            <div class="project-badges">
+              <span class="project-badge">React</span>
+              <span class="project-badge">TypeScript</span>
+              <span class="project-badge">Firebase</span>
+            </div>
+            <div class="project-request-badge">
+              🔒 Source code available on request
+            </div>
+            <div class="project-links">
+              <button class="btn btn-primary btn-sm btn-details" data-project-id="2">
+                🔍 Details
+              </button>
+            </div>
+          </article>
+
+          <!-- Project 3 — AWS EC2 Linux Web Server -->
+          <article class="project-card glass-card reveal delay-3">
+            <div class="project-header">
+              <span class="project-number">03</span>
+              <span class="project-status">Cloud Project</span>
+            </div>
+            <h3 class="project-title">AWS EC2 Web Server</h3>
+            <p class="project-desc">
+              Configured Ubuntu EC2 instance, hosted site using Nginx, secured access keys, and configured firewalls.
+            </p>
+            <div class="project-badges">
+              <span class="project-badge">AWS</span>
+              <span class="project-badge">Linux</span>
+              <span class="project-badge">Nginx</span>
+            </div>
+            <div class="project-request-badge">
+              🔒 Source code available on request
+            </div>
+            <div class="project-links">
+              <button class="btn btn-primary btn-sm btn-details" data-project-id="3">
+                🔍 Details
+              </button>
+            </div>
+          </article>
+
+          <!-- Project 4 — Serverless Contact Form -->
+          <article class="project-card glass-card reveal delay-4">
+            <div class="project-header">
+              <span class="project-number">04</span>
+              <span class="project-status">Cloud Project</span>
+            </div>
+            <h3 class="project-title">Serverless Contact Form Backend</h3>
+            <p class="project-desc">
+              Built backend integrated with API Gateway, Lambda, SNS, and S3 static hosting for contact notifications.
+            </p>
+            <div class="project-badges">
+              <span class="project-badge">AWS Lambda</span>
+              <span class="project-badge">SNS</span>
+              <span class="project-badge">API Gateway</span>
+            </div>
+            <div class="project-request-badge">
+              🔒 Source code available on request
+            </div>
+            <div class="project-links">
+              <button class="btn btn-primary btn-sm btn-details" data-project-id="4">
+                🔍 Details
+              </button>
+            </div>
+          </article>
+
+          <!-- Project 5 — QR Code Generator (Only this has links) -->
+          <article class="project-card glass-card reveal delay-5">
+            <div class="project-header">
+              <span class="project-number">05</span>
+              <span class="project-status">Personal Project</span>
+            </div>
+            <h3 class="project-title">QR Code Generator</h3>
+            <p class="project-desc">
+              Developed responsive client-side QR Code Generator enabling instantaneous generation and image download.
+            </p>
+            <div class="project-badges">
+              <span class="project-badge">HTML5</span>
+              <span class="project-badge">CSS3</span>
+              <span class="project-badge">JavaScript</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/Dhruta01/QR-Code-Generator" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
+                🐙 GitHub
+              </a>
+              <a href="https://qr-code-generator-eta-six-63.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                🚀 Live Demo
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 6 — Rock Paper Scissors -->
+          <article class="project-card glass-card reveal delay-6">
+            <div class="project-header">
+              <span class="project-number">06</span>
+              <span class="project-status">Personal JS Project</span>
+            </div>
+            <h3 class="project-title">Rock Paper Scissors</h3>
+            <p class="project-desc">
+              Interactive browser-based game with CSS animations, scoreboard state persistence, and responsive UI.
+            </p>
+            <div class="project-badges">
+              <span class="project-badge">HTML</span>
+              <span class="project-badge">CSS</span>
+              <span class="project-badge">JavaScript</span>
+            </div>
+            <div class="project-request-badge">
+              🔒 Source code available on request
+            </div>
+            <div class="project-links">
+              <button class="btn btn-primary btn-sm btn-details" data-project-id="6">
+                🔍 Details
+              </button>
+            </div>
+          </article>
+
+          <!-- Project 7 — Tic Tac Toe -->
+          <article class="project-card glass-card reveal delay-6" style="transition-delay: 0.15s;">
+            <div class="project-header">
+              <span class="project-number">07</span>
+              <span class="project-status">Personal JS Project</span>
+            </div>
+            <h3 class="project-title">Tic Tac Toe</h3>
+            <p class="project-desc">
+              Responsive two-player browser game with turn tracking, grid hover animations, and board win validations.
+            </p>
+            <div class="project-badges">
+              <span class="project-badge">HTML</span>
+              <span class="project-badge">CSS</span>
+              <span class="project-badge">JavaScript</span>
+            </div>
+            <div class="project-request-badge">
+              🔒 Source code available on request
+            </div>
+            <div class="project-links">
+              <button class="btn btn-primary btn-sm btn-details" data-project-id="7">
+                🔍 Details
+              </button>
+            </div>
+          </article>
+
+        </div><!-- /projects-grid -->
+      </div><!-- /container -->
+    </section><!-- /projects -->
+
+    <!-- ══════════════════════════════════════════════════════
+         EDUCATION SECTION
+         ══════════════════════════════════════════════════════ -->
+    <section id="education" class="section" aria-labelledby="education-heading">
+      <div class="container">
+
+        <div class="section-header reveal">
+          <span class="section-tag">// education.resume</span>
+          <h2 id="education-heading" class="section-title">Education</h2>
+          <p class="section-subtitle">Academic qualification history and metrics.</p>
+        </div>
+
+        <div class="timeline">
+
+          <!-- BSc -->
+          <div class="timeline-item reveal">
+            <div class="timeline-dot" aria-hidden="true">🎓</div>
+            <div class="timeline-content glass-card">
+              <div class="timeline-period">2021 – 2024</div>
+              <h3 class="timeline-title">Bachelor of Science in Computer Science</h3>
+              <p class="timeline-institution">University of Mumbai, India</p>
+              <p class="timeline-desc">
+                Engaged in foundational coursework covering Object-Oriented Programming, Data Structures,
+                Software Engineering, Database Architectures, and basic Networking.
+              </p>
+              <div class="timeline-badge">⭐ CGPA: 9.00 / 10.00</div>
+            </div>
+          </div>
+
+          <!-- HSC -->
+          <div class="timeline-item reveal">
+            <div class="timeline-dot" aria-hidden="true">🏫</div>
+            <div class="timeline-content glass-card">
+              <div class="timeline-period">2019 – 2021</div>
+              <h3 class="timeline-title">Higher Secondary Certificate (HSC)</h3>
+              <p class="timeline-institution">Maharashtra State Board</p>
+              <p class="timeline-desc">
+                Completed science stream with focus areas in Physics, Chemistry, Mathematics, and Computer Science.
+              </p>
+              <div class="timeline-badge">📊 Score: 58.67%</div>
+            </div>
+          </div>
+
+          <!-- SSC -->
+          <div class="timeline-item reveal">
+            <div class="timeline-dot" aria-hidden="true">📖</div>
+            <div class="timeline-content glass-card">
+              <div class="timeline-period">2019</div>
+              <h3 class="timeline-title">Secondary School Certificate (SSC)</h3>
+              <p class="timeline-institution">Maharashtra State Board</p>
+              <p class="timeline-desc">
+                High School education focusing on science and mathematics.
+              </p>
+              <div class="timeline-badge">📊 Score: 86.80%</div>
+            </div>
+          </div>
+
+        </div><!-- /timeline -->
+      </div><!-- /container -->
+    </section><!-- /education -->
+
+    <!-- ══════════════════════════════════════════════════════
+         CERTIFICATIONS SECTION
+         ══════════════════════════════════════════════════════ -->
+    <section id="certifications" class="section" aria-labelledby="certs-heading">
+      <div class="container">
+
+        <div class="section-header reveal">
+          <span class="section-tag">// certs.verified</span>
+          <h2 id="certs-heading" class="section-title">Certifications</h2>
+          <p class="section-subtitle">Verified programs and specialized technology tracks.</p>
+        </div>
+
+        <div class="certs-grid">
+
+          <div class="cert-card glass-card reveal-scale delay-1">
+            <div class="cert-icon-wrap" aria-hidden="true">🅱️</div>
+            <h3 class="cert-title">Bootstrap Development Course</h3>
+            <p class="cert-issuer">Professional Development</p>
+            <div class="cert-verified">✅ Verified Certificate</div>
+          </div>
+
+          <div class="cert-card glass-card reveal-scale delay-2">
+            <div class="cert-icon-wrap" aria-hidden="true">🤖</div>
+            <h3 class="cert-title">Bot Development Course</h3>
+            <p class="cert-issuer">Automation Technologies</p>
+            <div class="cert-verified">✅ Verified Certificate</div>
+          </div>
+
+          <div class="cert-card glass-card reveal-scale delay-3">
+            <div class="cert-icon-wrap" aria-hidden="true">🛡️</div>
+            <h3 class="cert-title">Cybersecurity with Generative AI</h3>
+            <p class="cert-issuer">AI Security Operations</p>
+            <div class="cert-verified">✅ Verified Certificate</div>
+          </div>
+
+        </div><!-- /certs-grid -->
+      </div><!-- /container -->
+    </section><!-- /certifications -->
+
+    <!-- ══════════════════════════════════════════════════════
+         CONTACT SECTION
+         ══════════════════════════════════════════════════════ -->
+    <section id="contact" class="section" aria-labelledby="contact-heading">
+      <div class="container">
+
+        <div class="section-header reveal">
+          <span class="section-tag">// api.contact</span>
+          <h2 id="contact-heading" class="section-title">Contact Me</h2>
+          <p class="section-subtitle">Get in touch to discuss positions, collaborations, or internships.</p>
+        </div>
+
+        <div class="contact-grid">
+
+          <!-- Left — Info cards -->
+          <div class="contact-info reveal-left">
+            <h3 style="font-size: var(--fs-xl); font-weight:700; margin-bottom:var(--space-md);">
+              Let's connect 🤝
+            </h3>
+            <p style="color:var(--clr-text-secondary); margin-bottom:var(--space-lg); line-height:1.7;">
+              I am actively seeking software engineering internships, junior developer roles, and DevOps opportunities.
+              Feel free to call, email, or message me via LinkedIn.
+            </p>
+
+            <div class="contact-info-list">
+              <a href="tel:9579000867" class="contact-info-item" aria-label="Call phone number 9579000867">
+                <div class="contact-icon" aria-hidden="true">📱</div>
+                <div>
+                  <span class="contact-detail-label">Phone</span>
+                  <span class="contact-detail-value">9579000867</span>
+                </div>
+              </a>
+
+              <a href="mailto:dhruta597@gmail.com" class="contact-info-item" aria-label="Send email to dhruta597@gmail.com">
+                <div class="contact-icon" aria-hidden="true">📧</div>
+                <div>
+                  <span class="contact-detail-label">Email</span>
+                  <span class="contact-detail-value">dhruta597@gmail.com</span>
+                </div>
+              </a>
+
+              <a href="https://www.linkedin.com/in/dhruta-nalawade-6b52ba36a" target="_blank" rel="noopener noreferrer" class="contact-info-item" aria-label="Open LinkedIn Profile">
+                <div class="contact-icon" aria-hidden="true">💼</div>
+                <div>
+                  <span class="contact-detail-label">LinkedIn</span>
+                  <span class="contact-detail-value">dhruta-nalawade-6b52ba36a</span>
+                </div>
+              </a>
+
+              <a href="https://github.com/Dhruta01" target="_blank" rel="noopener noreferrer" class="contact-info-item" aria-label="Open GitHub Profile">
+                <div class="contact-icon" aria-hidden="true">🐙</div>
+                <div>
+                  <span class="contact-detail-label">GitHub</span>
+                  <span class="contact-detail-value">github.com/Dhruta01</span>
+                </div>
+              </a>
+
+              <div class="contact-info-item" aria-label="Location: Ghansoli, Navi Mumbai">
+                <div class="contact-icon" aria-hidden="true">📍</div>
+                <div>
+                  <span class="contact-detail-label">Location</span>
+                  <span class="contact-detail-value">Ghansoli, Navi Mumbai</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right — Form -->
+          <div class="contact-form-wrap reveal-right">
+            <form id="contact-form" class="contact-form glass-card" style="padding: var(--space-lg);" novalidate aria-label="Contact submission form">
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="cf-name" class="form-label">Full Name *</label>
+                  <input type="text" id="cf-name" class="form-input" placeholder="Your Name" required aria-required="true" autocomplete="name" />
+                </div>
+                <div class="form-group">
+                  <label for="cf-email" class="form-label">Email Address *</label>
+                  <input type="email" id="cf-email" class="form-input" placeholder="name@domain.com" required aria-required="true" autocomplete="email" />
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="cf-subject" class="form-label">Subject *</label>
+                <input type="text" id="cf-subject" class="form-input" placeholder="Opportunity Type" required aria-required="true" />
+              </div>
+              <div class="form-group">
+                <label for="cf-message" class="form-label">Message *</label>
+                <textarea id="cf-message" class="form-textarea" placeholder="Details..." required aria-required="true"></textarea>
+              </div>
+
+              <button type="submit" id="contact-submit" class="btn btn-primary" style="justify-content:center;">
+                Send Message 🚀
+              </button>
+
+              <div id="form-success" class="form-success" role="alert" aria-live="polite">
+                ✅ Thank you! Message simulated successfully.
+              </div>
+            </form>
+          </div>
+
+        </div><!-- /contact-grid -->
+      </div><!-- /container -->
+    </section><!-- /contact -->
+
+  </main>
+
+  <!-- ============================================================
+       DYNAMIC PROJECT DETAILS MODAL
+       ============================================================ -->
+  <div id="project-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title-elm">
+    <div class="modal-overlay" aria-hidden="true"></div>
+    <div class="modal-content glass-card">
+      <button class="modal-close" aria-label="Close dialog">&times;</button>
+      <div class="modal-body">
+        <h2 id="modal-title-elm" class="modal-title">Project Details</h2>
+        <div class="modal-meta-grid">
+          <span class="modal-label">Status</span>
+          <span id="modal-status" class="modal-value">Academic Project</span>
+          <span class="modal-label">Security</span>
+          <span class="modal-value">Source code available on request</span>
+        </div>
+        <p class="modal-desc">Detailed project description goes here.</p>
+        <h3 style="font-size:var(--fs-sm); font-weight:700; color:var(--clr-text-muted);">TECHNOLOGY STACK</h3>
+        <div class="modal-taglist"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer id="footer" role="contentinfo">
+    <div class="footer-logo">DN.</div>
+
+    <nav class="footer-links" aria-label="Footer Nav Links">
+      <a href="#hero">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="footer-socials" aria-label="Social connections list">
+      <a href="https://github.com/Dhruta01" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="GitHub profile">🐙</a>
+      <a href="https://www.linkedin.com/in/dhruta-nalawade-6b52ba36a" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="LinkedIn profile">💼</a>
+      <a href="mailto:dhruta597@gmail.com" class="social-icon" aria-label="Mail to dhruta597@gmail.com">📧</a>
+      <a href="tel:9579000867" class="social-icon" aria-label="Call +91 9579000867">📱</a>
+    </div>
+
+    <p class="footer-copy">
+      Made with <span aria-label="love">❤️</span> by
+      <strong>Dhruta Santosh Nalawade</strong> &mdash;
+      &copy; <span id="footer-year"></span>. All rights reserved.
+    </p>
+
+    <script>document.getElementById('footer-year').textContent = new Date().getFullYear();</script>
+  </footer>
+
+  <!-- Scroll Back to Top -->
+  <button id="scroll-top" aria-label="Scroll back to top of page" title="Back to top">↑</button>
+
+  <!-- Script initialization -->
+  <script src="script.js" defer></script>
+</body>
+
+</html>
